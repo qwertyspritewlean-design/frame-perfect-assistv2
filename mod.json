@@ -1,0 +1,48 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "local.frame-perfect-assist",
+	"name": "Frame Perfect Assist",
+	"version": "v2.0.0",
+	"developer": "You",
+	"description": "Makes frame-perfect orb clicks easier by slightly enlarging orb hitboxes, plus optional coyote-time jumps.",
+	"tags": [
+		"gameplay",
+		"cheat"
+	],
+	"settings": {
+		"enabled": {
+			"name": "Enabled",
+			"description": "Turn the assist on or off. Orb changes apply the next time you enter a level.",
+			"type": "bool",
+			"default": true
+		},
+		"intensity": {
+			"name": "Intensity",
+			"description": "How many physics ticks (about 4 ms each) of early or late clicking are forgiven. 4 = about one frame at 60 FPS. Orb changes apply the next time you enter a level.",
+			"type": "int",
+			"default": 4,
+			"min": 0,
+			"max": 20,
+			"control": {
+				"slider": true,
+				"arrows": true,
+				"input": true
+			}
+		},
+		"bigger-orbs": {
+			"name": "Bigger orb hitboxes",
+			"description": "Orbs get slightly bigger hitboxes so early or late clicks still hit them. Works in every gamemode.",
+			"type": "bool",
+			"default": true
+		},
+		"coyote-jump": {
+			"name": "Late jumps off edges",
+			"description": "Cube, ball, robot and spider can still jump for a few ticks after walking off a block.",
+			"type": "bool",
+			"default": true
+		}
+	}
+}
